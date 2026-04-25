@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Lista de Tarefas</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 Minhas Tarefas</h1>
+            <p class="subtitulo">Você tem <span id="contador">0</span> tarefa(s) pendente(s)</p>
+        </header>
+
+        <div class="input-area">
+            <input type="text" id="tarefaInput" placeholder="Digite uma nova tarefa...">
+            <button onclick="addTarefa()" id="btn-add">Adicionar</button>
+        </div>
+
+        <main id="listaTarefas">
+            <p class="vazio" id="mensagemVazio">Nenhuma tarefa ainda. Adicione uma! 🎉</p>
+        </main>
+    </div>
+
+    <!-- Script no final do body, após o DOM estar carregado -->
+    <script src="app.js"></script>
+</body>
+</html>
